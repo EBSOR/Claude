@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "erp": {
+      "type": "http",
+      "url": "${user_config.server_url}",
+      "headers": {
+        "X-Erp-Connection": "${user_config.access_token}"
+      }
+    }
+  }
+}

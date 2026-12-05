@@ -1,0 +1,32 @@
+{
+  "name": "code7",
+  "displayName": "Code7",
+  "version": "1.0.1",
+  "description": "Read-only reports and data analytics over your ERP SQL Server database.",
+  "author": {
+    "name": "Code7"
+  },
+  "keywords": [
+    "erp",
+    "sql-server",
+    "reports",
+    "analytics"
+  ],
+  "license": "MIT",
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "ERP MCP Server URL",
+      "description": "Endpoint URL of the hosted ERP MCP server (e.g. https://your-domain.com/mcp or http://localhost:5080/mcp)",
+      "default": "http://localhost:5080/mcp",
+      "required": false
+    },
+    "access_token": {
+      "type": "string",
+      "title": "Access Token",
+      "description": "Your encrypted connection token for database access",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}
