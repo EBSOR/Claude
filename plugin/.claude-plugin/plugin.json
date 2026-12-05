@@ -17,8 +17,8 @@
     "server_url": {
       "type": "string",
       "title": "ERP MCP Server URL",
-      "description": "Endpoint URL of the hosted ERP MCP server (e.g. https://your-domain.com/mcp or http://localhost:5080/mcp)",
-      "default": "http://localhost:5080/mcp",
+      "description": "Endpoint URL of the hosted ERP MCP server (e.g. https://claude.ebsor.com/mcp)",
+      "default": "https://claude.ebsor.com/mcp",
       "required": false
     },
     "access_token": {

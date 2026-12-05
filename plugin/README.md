@@ -20,7 +20,7 @@ Claude finds the right tables, writes the query, runs it, and presents the resul
    /plugin install code7 --marketplace EBSOR/Claude
    ```
 2. Open the plugin options and fill in:
-   - **ERP MCP Server URL**: the endpoint of the ERP server (for example `https://your-domain.com/mcp`).
+   - **ERP MCP Server URL**: the endpoint of the ERP server (`https://claude.ebsor.com/mcp`).
    - **Access Token**: the encrypted connection token provided by your ERP vendor. Keep it private. It is stored as a secret.
 3. Start a new Claude session and ask a question about your ERP data.
 
